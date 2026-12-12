@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OrderManagement.Api.Tests/OrderManagement.Api.Tests.csproj" />
+  <Project Path="OrderManagement.Api/OrderManagement.Api.csproj" />
+</Solution>
